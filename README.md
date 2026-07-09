@@ -1,59 +1,166 @@
-# ReciclaBelemWeb
+# ♻️ Recicla Belém Web
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.7.
+Frontend da plataforma **Recicla Belém**, desenvolvido com **Angular** e **TypeScript**.
 
-## Development server
+O objetivo do projeto é facilitar a conexão entre cidadãos, cooperativas e pontos de coleta, promovendo o descarte correto de materiais recicláveis e incentivando práticas sustentáveis.
 
-To start a local development server, run:
+## 🚀 Tecnologias
+
+- Angular
+- TypeScript
+- Angular Router
+- RxJS
+- Angular HttpClient
+- SCSS
+- Bootstrap
+- JWT Authentication
+- ESLint
+
+## 📂 Estrutura do projeto
+
+```
+src/
+├── public/
+├── app/
+│   ├── components/
+│   ├── layouts/
+│   ├── pages/
+│   ├── services/
+│   ├── store/
+│   └── type/
+└── environments/
+```
+
+> A estrutura pode variar conforme a evolução do projeto.
+
+---
+
+## 📦 Instalação
+
+Clone o repositório:
+
+```bash
+git clone https://github.com/francovictor-dev/recicla-belem-web.git
+```
+
+Entre na pasta do projeto:
+
+```bash
+cd recicla-belem-web
+```
+
+Instale as dependências:
+
+```bash
+npm install
+```
+
+---
+
+## ⚙️ Variáveis de ambiente
+
+Configure os arquivos de ambiente em `src/environments`.
+
+Exemplo:
+
+**environment.ts**
+
+```ts
+export const environment = {
+  production: false,
+  apiUrl: 'http://localhost:8000',
+};
+```
+
+Para produção, utilize o arquivo `environment.prod.ts`.
+
+---
+
+## ▶️ Executando o projeto
+
+Inicie o servidor de desenvolvimento:
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+ou
 
 ```bash
-ng generate component component-name
+npm start
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+A aplicação estará disponível em:
 
-```bash
-ng generate --help
+```
+http://localhost:4200
 ```
 
-## Building
+---
 
-To build the project run:
+## 📦 Build para produção
 
 ```bash
 ng build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+ou
 
-## Running unit tests
+```bash
+npm run build
+```
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+Os arquivos compilados serão gerados na pasta:
+
+```
+dist/
+```
+
+---
+
+## 🧪 Executando testes
+
+Testes unitários:
 
 ```bash
 ng test
 ```
 
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
+Testes end-to-end (caso configurados):
 
 ```bash
 ng e2e
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+---
 
-## Additional Resources
+## ✨ Funcionalidades
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- Autenticação de usuários
+- Cadastro e login
+- Consulta de pontos de coleta
+- Visualização de pontos de coleta
+- Cadastro e gerenciamento de materiais recicláveis
+- Busca e filtros
+- Consumo de API REST
+- Interface responsiva
+
+> As funcionalidades podem variar conforme a evolução do projeto.
+
+---
+
+## 📱 Responsividade
+
+A interface foi desenvolvida para proporcionar uma boa experiência em dispositivos móveis, tablets e desktops.
+
+---
+
+## 📁 Projeto relacionado
+
+Este frontend consome a API **Recicla Belém API**, feito em PHP, responsável pela autenticação, gerenciamento de usuários, materiais recicláveis, cooperativas e pontos de coleta.
+
+---
+
+## 📄 Licença
+
+Este projeto foi desenvolvido para fins de estudo e aplicação real.

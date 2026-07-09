@@ -9,6 +9,11 @@
     <a class="active" href="/mapa">Mapa</a>
   </article>
   <div class="auth">
-    <a href="/autenticacao/login">Login</a>
+    @if (authStore.isAuth()) {
+      <app-button variant="outline" (click)="logout()"> Logout </app-button>
+    }
+    @if (!authStore.isAuth()) {
+      <a href="/autenticacao/login">Login</a>
+    }
   </div>
 </header>

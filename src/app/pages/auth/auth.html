@@ -7,16 +7,32 @@
       <span class="title">Bem vindo(a)</span>
       <span class="">Faça login para acessar recursos da plataforma</span>
 
-      <form>
+      <form [formGroup]="loginForm" (ngSubmit)="submit()">
         <div class="text-field">
           <label for="email">E-mail</label>
-          <app-input label="Email" type="email"></app-input>
+          <app-input formControlName="email" label="Email" type="email"></app-input>
+          @if (loginForm.controls['email'].touched) {
+            @if (loginForm.controls['email'].errors?.['required']) {
+              <small> Email obrigatório </small>
+            }
+            @if (loginForm.controls['email'].errors?.['email']) {
+              <small> Email inválido </small>
+            }
+          }
         </div>
         <div class="text-field">
           <label for="password">Senha</label>
-          <app-input label="Senha" type="password"></app-input>
+          <app-input formControlName="password" label="Senha" type="password"></app-input>
+          @if (loginForm.controls['password'].touched) {
+            @if (loginForm.controls['password'].errors?.['required']) {
+              <small> Senha obrigatória </small>
+            }
+            @if (loginForm.controls['password'].errors?.['minlength']) {
+              <small> Mínimo 8 caracteres </small>
+            }
+          }
         </div>
-        <app-button class="full" variant="contained">Login</app-button>
+        <app-button type="submit" class="full" variant="contained">Login</app-button>
       </form>
 
       <div class="line-container">

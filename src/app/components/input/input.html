@@ -1,1 +1,8 @@
-<input [type]="type" [placeholder]="placeholder" class="input" />
+<input
+  [type]="type"
+  [placeholder]="placeholder"
+  class="input"
+  [value]="value"
+  (input)="handleInput($event)"
+  (blur)="onTouched()"
+/>

@@ -10,5 +10,6 @@ import { Component, input } from '@angular/core';
 })
 export class Button {
   variant = input<'contained' | 'outline' | 'text'>('contained');
+  type = input<'button' | 'reset' | 'submit'>('button');
   class = input<string>('');
 }

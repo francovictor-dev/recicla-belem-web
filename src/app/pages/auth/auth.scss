@@ -28,6 +28,10 @@ h1 {
   color: var(--color-primary-600);
 }
 
+small {
+  color: var(--color-danger);
+}
+
 .app-card-content {
   min-width: 300px;
   display: flex;
